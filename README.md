@@ -1,4 +1,3 @@
-
 This project focuses on crop mapping using Sentinel-2 satellite imagery over an agricultural area in Konya, Türkiye.
 
 The main goal of this project is to build a simple remote sensing pipeline for detecting crop areas. The project includes satellite image search, study area selection, RGB band download, preprocessing, rule-based crop classification, visualization, and preparation for segmentation-based analysis.
